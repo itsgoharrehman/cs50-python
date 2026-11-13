@@ -31,6 +31,10 @@ The repository covers all core pedagogical modules, problem sets, and unit testi
 | **Week 2: Loops** | `for` and `while` iteration, string traversal, list comprehension | `camel.py`, `coke.py`, `twttr.py`, `plates.py`, `nutrition.py` |
 | **Week 3: Exceptions** | Defensive programming, `try-except-else-finally`, loop reprompting | `fuel.py`, `taqueria.py`, `grocery.py`, `outdated.py` |
 | **Week 4: Libraries** | Python Standard Library (`sys`, `random`, `requests`, CLI arguments) | `emojize.py`, `figlet.py`, `adieu.py`, `game.py`, `professor.py`, `bitcoin.py` |
+| **Week 5: Unit Tests** | Automated testing with `pytest`, asserting edge cases and exceptions | `test_twttr`, `test_bank`, `test_plates`, `test_fuel` |
+| **Week 6: File I/O** | Reading and writing files, CSV processing, image manipulation | `lines.py`, `pizza.py`, `scourgify.py`, `shirt.py` |
+| **Week 7: Regular Expressions** | Pattern matching, input validation, extracting groups with `re` | `numb3rs.py`, `watch.py`, `working.py`, `um.py`, `response.py` |
+| **Week 8: Object-Oriented Programming** | Classes, objects, methods, properties, operator overloading | `seasons.py`, `jar.py`, `shirtificate.py` |
 
 ---
 
@@ -49,6 +53,10 @@ cs50-python/
 ├── week2/                          # Loops and list iterations
 ├── week3/                          # Exception handling and input assertions
 ├── week4/                          # Standard library and third-party modules
+├── week5/                          # Unit testing with pytest
+├── week6/                          # File input/output and image processing
+├── week7/                          # Regular expressions and pattern matching
+├── week8/                          # Object-oriented programming and classes
 ├── requirements.txt                # Testing and execution dependencies
 ├── LICENSE                         # Educational Coursework License
 ├── SECURITY.md                     # Security policy and disclosure protocol
